@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Meu Amor ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="estrelas"></div>
+<div class="chuva-coracoes"></div>
+
+<!-- PAGINA INICIAL -->
+
+<section id="entrada">
+
+<h1 class="titulo">Para o Amor da Minha Vida ❤️</h1>
+
+<p>
+Preparei algo especial para você.
+Cada pedacinho desse site foi feito pensando
+nos nossos momentos juntos.
+</p>
+
+<button onclick="entrar()">Abrir surpresa 💌</button>
+
+</section>
+
+
+<!-- PAGINA PRINCIPAL -->
+
+<section id="principal">
+
+<h1 class="titulo">Nosso Amor ❤️</h1>
+
+<div id="contador">
+
+Estamos juntos há
+
+<br>
+
+<span id="tempo"></span>
+
+</div>
+
+
+<!-- ENVELOPE -->
+
+<section class="carta-container">
+
+<div class="envelope" id="envelope" onclick="abrirCarta()">
+
+<div class="sombra"></div>
+
+<div class="corpo"></div>
+
+<div class="tampa"></div>
+
+<div class="selo">❤️</div>
+
+</div>
+
+<div class="carta" id="carta">
+
+<h2>Para você ❤️</h2>
+
+<p>
+Desde que você entrou na minha vida,
+tudo ficou mais bonito.
+</p>
+
+<p>
+Seu sorriso ilumina meus dias,
+seu abraço é meu lugar favorito
+e seu amor é a coisa mais especial que eu tenho.
+</p>
+
+<p>
+Cada momento ao seu lado vira uma lembrança
+que guardo com muito carinho.
+</p>
+
+<p>
+Obrigado por fazer parte da minha vida
+e por construir essa história linda comigo.
+</p>
+
+<p>
+Eu te amo hoje, amanhã e sempre ❤️
+</p>
+
+<button onclick="fecharCarta()">Fechar</button>
+
+</div>
+
+</section>
+
+
+<h2 class="galeria-titulo">Nossos Momentos Juntos 📸</h2>
+
+
+<!-- CARROSSEL -->
+
+<div class="carrossel-container">
+
+<button class="seta esquerda" onclick="mudarSlide(-1)">❮</button>
+
+<div class="carrossel">
+
+<img class="slide" src="foto1.jpg">
+<img class="slide" src="foto2.jpg">
+<img class="slide" src="foto3.jpg">
+<img class="slide" src="foto4.jpg">
+<img class="slide" src="foto5.jpg">
+<img class="slide" src="foto6.jpg">
+<img class="slide" src="foto7.jpg">
+<img class="slide" src="foto8.jpg">
+
+</div>
+
+<button class="seta direita" onclick="mudarSlide(1)">❯</button>
+
+</div>
+
+</section>
+
+
+<audio id="musica" src="M&K.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
